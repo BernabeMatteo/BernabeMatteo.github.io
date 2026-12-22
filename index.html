@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matteo Bernabe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--sl:light-dark(#566270,#9ba7b3);--y:#ffd84a}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;place-items:center;padding:24px}
+main{width:min(100%,520px)}
+h1{font-size:clamp(36px,7vw,56px);line-height:1.05;margin:0 0 28px;font-weight:800}
+.door{display:flex;align-items:center;gap:18px;padding:22px 24px;border-radius:20px;background:var(--y);color:#101418;text-decoration:none;transition:transform .2s}
+.door:hover{transform:translateY(-3px)}
+.door svg{flex:none}
+.door b{display:block;font-size:22px;line-height:1.2}
+.door span{font-size:15px;font-weight:500}
+.door i{margin-left:auto;font-style:normal;font-size:26px;font-weight:800;transition:transform .2s}
+.door:hover i{transform:translateX(4px)}
+p{margin:22px 0 0;color:var(--sl);font-size:15px}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Matteo Bernabe</h1>
+<a class="door" href="work/">
+<svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M8 17V12a9 9 0 0 1 18 0v5" fill="none" stroke="#101418" stroke-width="3.5"/><rect x="2" y="17" width="30" height="21" rx="5" fill="#101418"/><circle cx="17" cy="27.5" r="3" fill="#ffd84a"/></svg>
+<span><b>Work area</b>Password required</span>
+<i>→</i>
+</a>
+<p><a href="https://github.com/BernabeMatteo">github.com/BernabeMatteo</a></p>
+</main>
+</body>
+</html>
